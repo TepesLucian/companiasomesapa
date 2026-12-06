@@ -1,17 +1,27 @@
-<img src="https://raw.githubusercontent.com/TepesLucian/companiasomesapa/main/custom_components/casomes/brand/icon.png" alt="" width="112" align="right">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TepesLucian/companiasomesapa/main/custom_components/casomes/brand/icon@2x.png" alt="Compania de Apă Someș (myCAS) icon" width="160">
+</p>
 
-# Compania de Apă Someș (myCAS) pentru Home Assistant
+<h1 align="center">Compania de Apă Someș (myCAS) pentru Home Assistant</h1>
 
-[![hacs][hacs-badge]][hacs] [![Validate][validate-badge]][validate]
+<p align="center">
+  <a href="README.md">English</a> | <b>Română</b> | <a href="README.hu.md">Magyar</a>
+</p>
 
-*[Read in English](README.md) · [Magyarul](README.hu.md)*
+<p align="center">
+  Afișează în Home Assistant facturile de apă din <a href="https://mycas.casomes.ro/">myCAS</a>, portalul clienților Compania de Apă Someș (Cluj, Sălaj): cât ai de plată, când e scadența, indexul contorului cu istoricul lui, când e deschisă perioada de autocitire și <b>întreruperile de apă la adresa ta</b>, toate într-un calendar.
+</p>
 
-Afișează în Home Assistant facturile de apă din [myCAS](https://mycas.casomes.ro/), portalul
-clienților Compania de Apă Someș (Cluj, Sălaj): cât ai de plată, când e scadența, indexul
-contorului cu istoricul lui, când e deschisă perioada de autocitire și **întreruperile de
-apă la adresa ta**, toate într-un calendar.
+<p align="center">
+  Nu ai cont myCAS? Integrarea poate urmări și doar o adresă, pentru întreruperi de apă.
+</p>
 
-Nu ai cont myCAS? Integrarea poate urmări și doar o adresă, pentru întreruperi de apă.
+<p align="center">
+  <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Custom-41BDF5.svg" alt="HACS Custom"></a>
+  <a href="https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml"><img src="https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
+  <a href="https://github.com/TepesLucian/companiasomesapa/releases"><img src="https://img.shields.io/github/v/release/TepesLucian/companiasomesapa" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/TepesLucian/companiasomesapa" alt="License: MIT"></a>
+</p>
 
 > [!IMPORTANT]
 > **Realizată de comunitate.** Această integrare nu este afiliată cu, aprobată,
@@ -20,6 +30,11 @@ Nu ai cont myCAS? Integrarea poate urmări și doar o adresă, pentru întrerupe
 > Pentru facturi, plăți și indexuri, [portalul myCAS](https://mycas.casomes.ro/) și
 > Compania de Apă Someș sunt referința: dacă o valoare de aici diferă de cea din portal,
 > portalul are dreptate.
+
+> 🤖 **Construit cu AI.** Acest proiect a fost scris cu [Claude](https://claude.ai) (Anthropic),
+> sub îndrumare umană. Este testat cu o suită de teste automate și pe portalul real
+> mycas.casomes.ro și site-ul notificari.casomes.ro. Dacă preferi să nu folosești software
+> realizat cu ajutorul AI, această integrare nu este pentru tine.
 
 > [!NOTE]
 > **Doar citire.** Integrarea nu plătește, nu trimite indexul și nu modifică nimic în
@@ -458,8 +473,4 @@ CASOMES_LIVE=1 pytest tests/test_live.py -v -k notices   # doar anunțurile, fă
 Compania de Apă Someș S.A., folosite aici doar pentru a spune ce serviciu citește
 integrarea; nu implică nicio afiliere.
 
-[hacs]: https://hacs.xyz
-[hacs-badge]: https://img.shields.io/badge/HACS-Custom-orange.svg
-[validate]: https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml
-[validate-badge]: https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml/badge.svg
 [issues]: https://github.com/TepesLucian/companiasomesapa/issues

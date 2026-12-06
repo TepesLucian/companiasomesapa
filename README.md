@@ -1,17 +1,27 @@
-<img src="https://raw.githubusercontent.com/TepesLucian/companiasomesapa/main/custom_components/casomes/brand/icon.png" alt="" width="112" align="right">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TepesLucian/companiasomesapa/main/custom_components/casomes/brand/icon@2x.png" alt="Compania de Apă Someș (myCAS) icon" width="160">
+</p>
 
-# Compania de Apă Someș (myCAS) for Home Assistant
+<h1 align="center">Compania de Apă Someș (myCAS) for Home Assistant</h1>
 
-[![hacs][hacs-badge]][hacs] [![Validate][validate-badge]][validate]
+<p align="center">
+  <b>English</b> | <a href="README.ro.md">Română</a> | <a href="README.hu.md">Magyar</a>
+</p>
 
-*[Citește în română](README.ro.md) · [Magyarul](README.hu.md)*
+<p align="center">
+  Shows your water bills from <a href="https://mycas.casomes.ro/">myCAS</a>, the customer portal of Compania de Apă Someș (Cluj, Sălaj), in Home Assistant: what you owe, when it's due, your water meter index with its history, when the meter reading window is open, and <b>water outages at your address</b>, all on a calendar.
+</p>
 
-Shows your water bills from [myCAS](https://mycas.casomes.ro/), the customer portal of
-Compania de Apă Someș (Cluj, Sălaj), in Home Assistant: what you owe, when it's due, your
-water meter index with its history, when the meter reading window is open, and **water
-outages at your address**, all on a calendar.
+<p align="center">
+  No myCAS account? It can also just watch an address for water outages.
+</p>
 
-No myCAS account? It can also just watch an address for water outages.
+<p align="center">
+  <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Custom-41BDF5.svg" alt="HACS Custom"></a>
+  <a href="https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml"><img src="https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
+  <a href="https://github.com/TepesLucian/companiasomesapa/releases"><img src="https://img.shields.io/github/v/release/TepesLucian/companiasomesapa" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/TepesLucian/companiasomesapa" alt="License: MIT"></a>
+</p>
 
 > [!IMPORTANT]
 > **Community-made.** This integration is not affiliated with, endorsed, sponsored or
@@ -20,6 +30,11 @@ No myCAS account? It can also just watch an address for water outages.
 > bills, payments and meter readings, the [myCAS portal](https://mycas.casomes.ro/) and
 > Compania de Apă Someș are the reference: if a value here differs from the portal, the
 > portal is right.
+
+> 🤖 **Built with AI.** This project was written with [Claude](https://claude.ai) (Anthropic),
+> under human direction. It is tested with an automated test suite and against the live
+> mycas.casomes.ro portal and notificari.casomes.ro site. If you'd rather not use
+> AI-assisted software, this integration isn't for you.
 
 > [!NOTE]
 > **Read only.** The integration never pays, sends a meter index or changes anything on
@@ -440,8 +455,4 @@ CASOMES_LIVE=1 pytest tests/test_live.py -v -k notices   # outage notices only, 
 Apă Someș S.A., used here only to say which service the integration reads; no
 affiliation is implied.
 
-[hacs]: https://hacs.xyz
-[hacs-badge]: https://img.shields.io/badge/HACS-Custom-orange.svg
-[validate]: https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml
-[validate-badge]: https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml/badge.svg
 [issues]: https://github.com/TepesLucian/companiasomesapa/issues

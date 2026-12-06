@@ -1,17 +1,27 @@
-<img src="https://raw.githubusercontent.com/TepesLucian/companiasomesapa/main/custom_components/casomes/brand/icon.png" alt="" width="112" align="right">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TepesLucian/companiasomesapa/main/custom_components/casomes/brand/icon@2x.png" alt="Compania de Apă Someș (myCAS) icon" width="160">
+</p>
 
-# Compania de Apă Someș (myCAS) Home Assistanthoz
+<h1 align="center">Compania de Apă Someș (myCAS) Home Assistanthoz</h1>
 
-[![hacs][hacs-badge]][hacs] [![Validate][validate-badge]][validate]
+<p align="center">
+  <a href="README.md">English</a> | <a href="README.ro.md">Română</a> | <b>Magyar</b>
+</p>
 
-*[Read in English](README.md) · [Citește în română](README.ro.md)*
+<p align="center">
+  Megjeleníti a Home Assistantban a vízszámláit a <a href="https://mycas.casomes.ro/">myCAS</a> portálról, a Compania de Apă Someș (Kolozs és Szilágy megye) ügyfélportáljáról: mennyit kell fizetnie, mikor esedékes, a vízmérő állását és annak előzményeit, mikor van nyitva az önleolvasási időszak, valamint <b>a címét érintő vízkimaradásokat</b>, mindezt egy naptárban is.
+</p>
 
-Megjeleníti a Home Assistantban a vízszámláit a [myCAS](https://mycas.casomes.ro/)
-portálról, a Compania de Apă Someș (Kolozs és Szilágy megye) ügyfélportáljáról: mennyit
-kell fizetnie, mikor esedékes, a vízmérő állását és annak előzményeit, mikor van nyitva az
-önleolvasási időszak, valamint **a címét érintő vízkimaradásokat**, mindezt egy naptárban is.
+<p align="center">
+  Nincs myCAS-fiókja? Az integráció egy címet is figyelhet, csak a vízkimaradások miatt.
+</p>
 
-Nincs myCAS-fiókja? Az integráció egy címet is figyelhet, csak a vízkimaradások miatt.
+<p align="center">
+  <a href="https://github.com/hacs/integration"><img src="https://img.shields.io/badge/HACS-Custom-41BDF5.svg" alt="HACS Custom"></a>
+  <a href="https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml"><img src="https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
+  <a href="https://github.com/TepesLucian/companiasomesapa/releases"><img src="https://img.shields.io/github/v/release/TepesLucian/companiasomesapa" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/TepesLucian/companiasomesapa" alt="License: MIT"></a>
+</p>
 
 > [!IMPORTANT]
 > **Közösségi fejlesztés.** Ez az integráció nem áll kapcsolatban a Compania de Apă Someș
@@ -20,6 +30,12 @@ Nincs myCAS-fiókja? Az integráció egy címet is figyelhet, csak a vízkimarad
 > Compania de Apă Someș vállalatot keresse meg. A számlák, a fizetések és a mérőállások
 > tekintetében a [myCAS portál](https://mycas.casomes.ro/) és a Compania de Apă Someș a
 > mérvadó: ha egy érték itt eltér a portálon látottól, a portálnak van igaza.
+
+> 🤖 **MI-vel készült.** Ezt a projektet a [Claude](https://claude.ai) (Anthropic) segítségével
+> írták, emberi irányítás mellett. Automatizált tesztekkel, valamint a valódi
+> mycas.casomes.ro portálon és notificari.casomes.ro oldalon tesztelték. Ha nem szeretne
+> mesterséges intelligencia segítségével készült szoftvert használni, ez az integráció nem
+> Önnek való.
 
 > [!NOTE]
 > **Csak olvasás.** Az integráció soha nem fizet, nem küld be mérőállást, és semmit nem
@@ -476,8 +492,4 @@ CASOMES_LIVE=1 pytest tests/test_live.py -v -k notices   # csak a közlemények,
 Someș S.A. nevei, itt csak annak megjelölésére szolgálnak, hogy az integráció melyik
 szolgáltatást olvassa; semmilyen kapcsolatra nem utalnak.
 
-[hacs]: https://hacs.xyz
-[hacs-badge]: https://img.shields.io/badge/HACS-Custom-orange.svg
-[validate]: https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml
-[validate-badge]: https://github.com/TepesLucian/companiasomesapa/actions/workflows/validate.yml/badge.svg
 [issues]: https://github.com/TepesLucian/companiasomesapa/issues
