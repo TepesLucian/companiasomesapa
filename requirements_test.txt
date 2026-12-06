@@ -1,2 +1,4 @@
 pytest-homeassistant-custom-component
 pytest-cov
+# The integration's own requirement (manifest.json), for the bill and notice PDFs.
+pypdf>=5.1.0,<8
