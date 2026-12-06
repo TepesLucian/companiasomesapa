@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/TepesLucian/companiasomesapa/main/custom_components/casomes/brand/icon.png" alt="" width="112" align="right">
+
 # Compania de Apă Someș (myCAS) Home Assistanthoz
 
 [![hacs][hacs-badge]][hacs] [![Validate][validate-badge]][validate]
