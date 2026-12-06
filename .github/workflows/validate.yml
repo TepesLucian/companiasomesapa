@@ -1,0 +1,39 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements_test.txt
+      - name: Tests (plus the real portal on the weekly run, if the secrets are set)
+        env:
+          CASOMES_EMAIL: ${{ github.event_name == 'schedule' && secrets.CASOMES_EMAIL || '' }}
+          CASOMES_PASSWORD: ${{ github.event_name == 'schedule' && secrets.CASOMES_PASSWORD || '' }}
+        run: pytest --cov=custom_components.casomes --cov-branch --cov-report=term-missing
+
+  hacs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with:
+          category: integration
+          # The icon ships in custom_components/casomes/brand/ (HA 2026.3+)
+          # instead of the home-assistant/brands repository.
+          ignore: brands
+
+  hassfest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: home-assistant/actions/hassfest@master

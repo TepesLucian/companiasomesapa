@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html" lang="ro">
+<head>
+    <title>Acasa | CASOMES</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="version" content="standalone">
+        <meta name="google-site-verification" content="rElDgAIGl7XwkkraZdetUAz5m6O5YsyBuKNixGYlUVM"/>
+<!-- Start SmartBanner configuration -->
+    <meta name="smartbanner:title" content="MyCAS">
+    <meta name="smartbanner:author" content="Compania de Apa Somes S.A.">
+    <meta name="smartbanner:price" content="FREE">
+    <meta name="smartbanner:price-suffix-apple" content=" - Pe App Store">
+    <meta name="smartbanner:price-suffix-google" content=" - Pe Google Play">
+    <meta name="smartbanner:icon-apple" content="https://mycas.casomes.ro/appicon.png">
+    <meta name="smartbanner:icon-google" content="https://mycas.casomes.ro/appicon.png">
+    <meta name="smartbanner:button" content="DOWNLOAD">
+    <meta name="smartbanner:button-url-apple" content="https://itunes.apple.com/us/app/quickmobile-ro/id1403802211?ls=1&mt=8">
+    <meta name="smartbanner:button-url-google" content="https://play.google.com/store/apps/details?id=com.casomes.facturi">
+    <meta name="smartbanner:enabled-platforms" content="android,ios">
+    <meta name="smartbanner:custom-design-modifier" content="quickmobile.ro">
+    <!-- End SmartBanner configuration -->
+</head>
+<body>
+<div class="container" style="position: relative; padding-bottom: 32px">
+    <section id="header">
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="logo-wrapper">
+                    <a href="https://mycas.casomes.ro"></a>
+                </div>
+            </div>
+                            <div class="col-sm-6 help-btn-wrapper">
+                    <a href="https://mycas.casomes.ro/contact" class="help-btn"> Aveti nevoie de ajutor pentru logare si autentificare? </a>
+                </div>
+                    </div>
+    </section>
+    <section id="content">
+    <div class="card" style="border: 0">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card-body">
+                    <h1 class="welcome-text"> Bine ati venit pe portalul online de relații clienți al <br><p style="color: #118ACB">Compania de Apa Somes S.A.</p></h1>
+                                        <form method="POST" id="loginForm" action="https://mycas.casomes.ro/login">
+                        <input type="hidden" name="_token" value="test-csrf-token" autocomplete="off">
+                        <div class="form-group">
+                            <label for="email" style="color: #6D6E71; margin-bottom: 10px">Email</label>
+                            <input type="email" class="form-control form-control-lg " id="email" name="email" value="" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password" style="color: #6D6E71; margin-bottom: 10px; font-size: 12px">Parola</label>
+                            <input type="password" class="form-control form-control-lg " id="password" name="password" value="" required>
+                        </div>
+                        <div class="text-center">
+                            <div class="form-group text-center form-text">
+                                <a href="https://mycas.casomes.ro/recuperare-parola">V-ati uitat parola?</a>
+                            </div>
+                            <div class="form-group">
+                                <button class="btn btn-primary btn-lg btn-wide" type="submit">Autentificare</button>
+                            </div>
+                            <div class="form-group">
+                                <a class="btn btn-light btn-lg btn-wide" href="https://mycas.casomes.ro/inregistrare">Creati cont</a>
+                            </div>
+                        </div>
+                    </form>
+                                            <div class="text-hr"><span>sau</span></div>
+                        <div class="form-group social-btns" style="text-align: center">
+                                                                                        <a href="https://mycas.casomes.ro/login/google" class="btn btn-google btn-wide btn-lg"><i class="fab fa-google"></i> Google</a>
+                                                                                </div>
+                                    </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card-body bg-gray" id="instruction-text" style="height: 100%;">
+                    <div class="instructions-group">
+                        <div class="bubble"></div>
+                        <div>Pentru a va autentifica vă rugam să folositi adresa de email de pe care v-ati creat contul dvs.</div>
+                    </div>
+                    <div class="instructions-group">
+                        <div class="bubble"></div>
+                        <div>Beneficii:</div>
+                        <ul class="instructions-list">
+                            <li>Contractarea online a serviciilor de apă/canal</li>
+                            <li>Depunerea online a cererilor de avize/recepții </li>
+                            <li>Vizualizarea online a facturilor</li>
+                            <li>Plata online a facturilor</li>
+                        </ul>
+                    </div>
+                    <div class="instructions-group">
+                        <div class="bubble"></div>
+                        <div>Aveti neclaritati?</div>
+                        <div>Vedeti pagina de <a href="https://mycas.casomes.ro/informatii/intrebari-frecvente">Instructiuni de utilizare</a>.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section id="footer">
+    <div class="row">
+        <div class="col-sm-6">
+            <span>COPYRIGHT @ 2026 Compania de Apa Somes S.A.</span>
+        </div>
+        <div class="col-sm-6 d-flex justify-content-end footer-links">
+            <a href="https://mycas.casomes.ro/informatii/politica-confidentialitate">Politica confidentialitate</a>
+            <a href="https://mycas.casomes.ro/informatii/termeni-si-conditii">Termeni si conditii</a>
+        </div>
+    </div>
+    <div style="text-align: right; margin-top: 32px;">&nbsp;</div>
+</section>
+    </section>
+</div>
+</body>
+</html>

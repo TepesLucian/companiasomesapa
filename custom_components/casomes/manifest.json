@@ -1,0 +1,19 @@
+{
+  "domain": "casomes",
+  "name": "Compania de Apă Someș (myCAS)",
+  "after_dependencies": [
+    "recorder"
+  ],
+  "codeowners": [
+    "@TepesLucian"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/TepesLucian/companiasomesapa",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/TepesLucian/companiasomesapa/issues",
+  "requirements": [
+    "pypdf>=5.1.0,<8"
+  ],
+  "version": "0.1.0"
+}

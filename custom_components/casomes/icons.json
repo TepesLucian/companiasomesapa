@@ -1,0 +1,67 @@
+{
+  "entity": {
+    "sensor": {
+      "amount_due": {
+        "default": "mdi:cash-clock"
+      },
+      "unpaid_invoices": {
+        "default": "mdi:file-document-alert-outline"
+      },
+      "next_due_date": {
+        "default": "mdi:calendar-alert"
+      },
+      "latest_invoice_amount": {
+        "default": "mdi:file-document-outline"
+      },
+      "latest_invoice_issue_date": {
+        "default": "mdi:calendar-import"
+      },
+      "latest_invoice_due_date": {
+        "default": "mdi:calendar-clock"
+      },
+      "reading_window_start": {
+        "default": "mdi:calendar-start"
+      },
+      "reading_window_end": {
+        "default": "mdi:calendar-end"
+      },
+      "meter_index": {
+        "default": "mdi:gauge"
+      },
+      "latest_consumption": {
+        "default": "mdi:water"
+      }
+    },
+    "binary_sensor": {
+      "unpaid": {
+        "default": "mdi:cash-check",
+        "state": {
+          "on": "mdi:cash-remove"
+        }
+      },
+      "overdue": {
+        "default": "mdi:calendar-check",
+        "state": {
+          "on": "mdi:calendar-alert"
+        }
+      },
+      "reading_window_open": {
+        "default": "mdi:counter",
+        "state": {
+          "on": "mdi:water-check"
+        }
+      },
+      "outage": {
+        "default": "mdi:water-check",
+        "state": {
+          "on": "mdi:water-off"
+        }
+      }
+    },
+    "calendar": {
+      "calendar": {
+        "default": "mdi:calendar-blank"
+      }
+    }
+  }
+}

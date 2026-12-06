@@ -1,0 +1,134 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Compania de Apă Someș",
+        "description": "Adaugă contul myCAS (facturi, contor și întreruperi la locurile tale de consum) sau doar o adresă urmărită pentru întreruperi de apă.\n\nRealizată de comunitate: nu este afiliată cu, aprobată sau susținută de Compania de Apă Someș.",
+        "menu_options": {
+          "account": "Cont myCAS",
+          "address": "Doar întreruperi (fără cont)"
+        }
+      },
+      "account": {
+        "title": "Autentificare myCAS",
+        "description": "Folosește emailul și parola cu care intri pe {portal_url}. Integrarea doar citește facturile și perioada de autocitire; nu plătește, nu trimite indexul și nu modifică nimic în cont.",
+        "data": {
+          "email": "Email",
+          "password": "Parolă"
+        },
+        "data_description": {
+          "email": "Emailul contului myCAS.",
+          "password": "Dacă intri pe myCAS cu Google, setează mai întâi o parolă pe portal (Recuperare parolă)."
+        }
+      },
+      "address": {
+        "title": "Urmărește o adresă pentru întreruperi de apă",
+        "description": "Anunțurile de întrerupere sunt citite de pe {notices_url} (public, fără autentificare). Nu se trimite nimic despre tine.",
+        "data": {
+          "locality": "Localitate",
+          "street": "Stradă"
+        },
+        "data_description": {
+          "locality": "Ca pe factură, de ex. Cluj-Napoca sau Gilău.",
+          "street": "De ex. Strada Observatorului. Lasă gol pentru orice întrerupere din localitate."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Autentificare myCAS din nou",
+        "description": "Portalul nu mai acceptă parola pentru {email}. Introdu parola pe care o folosești acum pe {portal_url}.",
+        "data": {
+          "password": "Parolă"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Portalul nu a acceptat emailul și parola. Verifică dacă funcționează pe mycas.casomes.ro.",
+      "cannot_connect": "Portalul nu a putut fi citit. Încearcă mai târziu; detaliile sunt în jurnal.",
+      "unknown": "Eroare neașteptată; detaliile sunt în jurnal.",
+      "invalid_locality": "Completează localitatea.",
+      "invalid_street": "Completează numele străzii, nu doar tipul."
+    },
+    "abort": {
+      "already_configured": "Acest cont sau această adresă este deja adăugată.",
+      "reauth_successful": "Autentificare reușită."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opțiuni myCAS",
+        "data": {
+          "update_interval_hours": "Citește portalul la fiecare",
+          "outages": "Întreruperi apă"
+        },
+        "data_description": {
+          "update_interval_hours": "În ore. Facturile vin o dată pe lună, deci nu e nevoie de citiri dese.",
+          "outages": "Caută adresele locurilor de consum în anunțurile de pe {notices_url} (public, fără autentificare). Adaugă senzorul Apă oprită; întreruperile apar și în calendar."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "amount_due": {
+        "name": "Sumă de plată"
+      },
+      "unpaid_invoices": {
+        "name": "Număr facturi neachitate"
+      },
+      "next_due_date": {
+        "name": "Următoarea scadență"
+      },
+      "latest_invoice_amount": {
+        "name": "Ultima factură"
+      },
+      "latest_invoice_issue_date": {
+        "name": "Ultima factură emisă"
+      },
+      "latest_invoice_due_date": {
+        "name": "Ultima factură scadentă"
+      },
+      "meter_index": {
+        "name": "Index contor"
+      },
+      "latest_consumption": {
+        "name": "Consum ultima factură"
+      },
+      "reading_window_start": {
+        "name": "Început perioadă autocitire"
+      },
+      "reading_window_end": {
+        "name": "Sfârșit perioadă autocitire"
+      }
+    },
+    "binary_sensor": {
+      "unpaid": {
+        "name": "Facturi neachitate"
+      },
+      "overdue": {
+        "name": "Facturi restante"
+      },
+      "reading_window_open": {
+        "name": "Perioadă autocitire deschisă"
+      },
+      "outage": {
+        "name": "Apă oprită"
+      }
+    },
+    "calendar": {
+      "calendar": {
+        "name": "Calendar"
+      }
+    }
+  },
+  "issues": {
+    "portal_changed": {
+      "title": "myCAS: o pagină a portalului nu poate fi citită ({title})",
+      "description": "Integrarea nu a putut interpreta o pagină de pe mycas.casomes.ro:\n\n`{reason}`\n\nCel mai probabil paginile portalului s-au schimbat, așa că facturile nu se actualizează (rămân ultimele cunoscute). Nu are legătură cu autentificarea. Te rog [deschide un issue]({issues_url}) și atașează fișierul de diagnosticare (Setări → Dispozitive și servicii → Compania de Apă Someș → ⋮ → Descarcă diagnosticarea); nu conține date personale. Mesajul dispare singur când pagina poate fi citită din nou."
+    },
+    "notices_changed": {
+      "title": "Anunțurile de întrerupere a apei nu pot fi citite",
+      "description": "Integrarea nu a putut interpreta pagina cu anunțuri de întrerupere (notificari.casomes.ro/blogs):\n\n`{reason}`\n\nCel mai probabil pagina s-a schimbat, așa că întreruperile noi nu sunt detectate (rămân ultimele cunoscute). Te rog [deschide un issue]({issues_url}). Mesajul dispare singur când pagina poate fi citită din nou."
+    }
+  }
+}

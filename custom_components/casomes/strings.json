@@ -1,0 +1,134 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Compania de Apă Someș",
+        "description": "Add your myCAS account (bills, meter, and outages at your homes), or just an address to watch for water outages.\n\nCommunity-made: not affiliated with, endorsed or supported by Compania de Apă Someș.",
+        "menu_options": {
+          "account": "myCAS account",
+          "address": "Outages only (no account)"
+        }
+      },
+      "account": {
+        "title": "Log in to myCAS",
+        "description": "Use the email and password you log in with at {portal_url}. The integration only reads your bills and the meter reading window; it never pays, sends a meter index or changes anything on your account.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        },
+        "data_description": {
+          "email": "The email of your myCAS account.",
+          "password": "If you sign in to myCAS with Google, set a password on the portal first (Recuperare parolă)."
+        }
+      },
+      "address": {
+        "title": "Watch an address for water outages",
+        "description": "Water outage notices are read from {notices_url} (public, no login). Nothing about you is sent there.",
+        "data": {
+          "locality": "Locality",
+          "street": "Street"
+        },
+        "data_description": {
+          "locality": "As written on the bill, e.g. Cluj-Napoca or Gilău.",
+          "street": "e.g. Strada Observatorului. Leave empty to be told about any outage in the locality."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Log in to myCAS again",
+        "description": "The portal no longer accepts the password for {email}. Enter the password you now use at {portal_url}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The portal did not accept this email and password. Check that they work at mycas.casomes.ro.",
+      "cannot_connect": "Could not read the portal. Try again later; the log has the details.",
+      "unknown": "Unexpected error; the log has the details.",
+      "invalid_locality": "Enter the locality.",
+      "invalid_street": "Enter the street name, not only its type."
+    },
+    "abort": {
+      "already_configured": "This account or address is already added.",
+      "reauth_successful": "Logged in again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "myCAS options",
+        "data": {
+          "update_interval_hours": "Read the portal every",
+          "outages": "Water outages"
+        },
+        "data_description": {
+          "update_interval_hours": "In hours. Bills come once a month, so there is no need to read the portal often.",
+          "outages": "Look for your homes' addresses in the outage notices at {notices_url} (public, no login). Adds a Water outage sensor; outages also show on the calendar."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "amount_due": {
+        "name": "Amount due"
+      },
+      "unpaid_invoices": {
+        "name": "Number of unpaid bills"
+      },
+      "next_due_date": {
+        "name": "Next due date"
+      },
+      "latest_invoice_amount": {
+        "name": "Latest bill"
+      },
+      "latest_invoice_issue_date": {
+        "name": "Latest bill issued"
+      },
+      "latest_invoice_due_date": {
+        "name": "Latest bill due"
+      },
+      "meter_index": {
+        "name": "Meter index"
+      },
+      "latest_consumption": {
+        "name": "Consumption on latest bill"
+      },
+      "reading_window_start": {
+        "name": "Meter reading window start"
+      },
+      "reading_window_end": {
+        "name": "Meter reading window end"
+      }
+    },
+    "binary_sensor": {
+      "unpaid": {
+        "name": "Unpaid bills"
+      },
+      "overdue": {
+        "name": "Overdue bills"
+      },
+      "reading_window_open": {
+        "name": "Meter reading window open"
+      },
+      "outage": {
+        "name": "Water outage"
+      }
+    },
+    "calendar": {
+      "calendar": {
+        "name": "Calendar"
+      }
+    }
+  },
+  "issues": {
+    "portal_changed": {
+      "title": "myCAS: a portal page can't be read ({title})",
+      "description": "The integration couldn't make sense of a page on mycas.casomes.ro:\n\n`{reason}`\n\nThe portal's pages have probably changed, so the bills aren't updated (the last known ones stay). This is not about your login. Please [open an issue]({issues_url}) and attach the diagnostics (Settings → Devices & services → Compania de Apă Someș → ⋮ → Download diagnostics); they leave out your personal data. This message goes away by itself once the page reads correctly again."
+    },
+    "notices_changed": {
+      "title": "Water outage notices can't be read",
+      "description": "The integration couldn't make sense of the outage notices page (notificari.casomes.ro/blogs):\n\n`{reason}`\n\nThe page has probably changed, so new outages aren't detected (the last known ones stay). Please [open an issue]({issues_url}). This message goes away by itself once the page reads correctly again."
+    }
+  }
+}

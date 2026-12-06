@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.coverage
+coverage.xml
+.idea/
+.ruff_cache/
+.env
+# Pages saved from the portal while logged in: they hold real names,
+# addresses and account numbers. Tests use anonymized copies in tests/fixtures.
+Pages/
+.DS_Store

@@ -1,0 +1,134 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Compania de Apă Someș",
+        "description": "Adja hozzá myCAS-fiókját (számlák, vízmérő és vízkimaradások a fogyasztási helyein), vagy csak egy címet, amelyen a vízkimaradásokat figyelni szeretné.\n\nKözösségi fejlesztés: nem áll kapcsolatban a Compania de Apă Someș vállalattal, és a vállalat nem hagyta jóvá és nem támogatja.",
+        "menu_options": {
+          "account": "myCAS-fiók",
+          "address": "Csak vízkimaradások (fiók nélkül)"
+        }
+      },
+      "account": {
+        "title": "myCAS-bejelentkezés",
+        "description": "Azt az e-mail-címet és jelszót használja, amellyel a {portal_url} oldalon bejelentkezik. Az integráció csak a számlákat és az önleolvasási időszakot olvassa be; soha nem fizet, nem küld be mérőállást, és semmit nem módosít a fiókjában.",
+        "data": {
+          "email": "E-mail",
+          "password": "Jelszó"
+        },
+        "data_description": {
+          "email": "A myCAS-fiók e-mail-címe.",
+          "password": "Ha Google-fiókkal jelentkezik be a portálra, előbb állítson be jelszót a portálon (Recuperare parolă)."
+        }
+      },
+      "address": {
+        "title": "Vízkimaradások figyelése egy címen",
+        "description": "Az integráció a vízkimaradási közleményeket a {notices_url} oldalról olvassa be (nyilvános, bejelentkezés nélkül). Önről semmilyen adatot nem küld oda.",
+        "data": {
+          "locality": "Település",
+          "street": "Utca"
+        },
+        "data_description": {
+          "locality": "Románul, ahogy a számlán szerepel, pl. Cluj-Napoca (nem Kolozsvár) vagy Gilău (nem Gyalu).",
+          "street": "Románul, pl. Strada Observatorului. Hagyja üresen, ha a település bármely vízkimaradásáról értesülni szeretne."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Újbóli myCAS-bejelentkezés",
+        "description": "A portál már nem fogadja el a(z) {email} fiók jelszavát. Adja meg azt a jelszót, amelyet most a {portal_url} oldalon használ.",
+        "data": {
+          "password": "Jelszó"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "A portál nem fogadta el ezt az e-mail-címet és jelszót. Ellenőrizze, hogy működnek-e a mycas.casomes.ro oldalon.",
+      "cannot_connect": "Nem sikerült beolvasni a portált. Próbálja újra később; a részletek a naplóban találhatók.",
+      "unknown": "Váratlan hiba; a részletek a naplóban találhatók.",
+      "invalid_locality": "Adja meg a települést.",
+      "invalid_street": "Adja meg az utca nevét, ne csak a típusát."
+    },
+    "abort": {
+      "already_configured": "Ez a fiók vagy cím már hozzá van adva.",
+      "reauth_successful": "Az újrahitelesítés sikeres volt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "myCAS-beállítások",
+        "data": {
+          "update_interval_hours": "A portál beolvasásának gyakorisága",
+          "outages": "Vízkimaradások"
+        },
+        "data_description": {
+          "update_interval_hours": "Órában. A számlák havonta egyszer érkeznek, ezért nem kell gyakran beolvasni a portált.",
+          "outages": "A fogyasztási helyek címét keresi a {notices_url} oldalon közzétett vízkimaradási közleményekben (nyilvános, bejelentkezés nélkül). Hozzáad egy Vízkimaradás érzékelőt; a vízkimaradások a naptárban is megjelennek."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "amount_due": {
+        "name": "Fizetendő összeg"
+      },
+      "unpaid_invoices": {
+        "name": "Kifizetetlen számlák száma"
+      },
+      "next_due_date": {
+        "name": "Következő fizetési határidő"
+      },
+      "latest_invoice_amount": {
+        "name": "Legutóbbi számla"
+      },
+      "latest_invoice_issue_date": {
+        "name": "Legutóbbi számla kelte"
+      },
+      "latest_invoice_due_date": {
+        "name": "Legutóbbi számla fizetési határideje"
+      },
+      "meter_index": {
+        "name": "Mérőállás"
+      },
+      "latest_consumption": {
+        "name": "Legutóbbi számla fogyasztása"
+      },
+      "reading_window_start": {
+        "name": "Önleolvasási időszak kezdete"
+      },
+      "reading_window_end": {
+        "name": "Önleolvasási időszak vége"
+      }
+    },
+    "binary_sensor": {
+      "unpaid": {
+        "name": "Kifizetetlen számlák"
+      },
+      "overdue": {
+        "name": "Lejárt határidejű számlák"
+      },
+      "reading_window_open": {
+        "name": "Önleolvasási időszak nyitva"
+      },
+      "outage": {
+        "name": "Vízkimaradás"
+      }
+    },
+    "calendar": {
+      "calendar": {
+        "name": "Naptár"
+      }
+    }
+  },
+  "issues": {
+    "portal_changed": {
+      "title": "myCAS: a portál egyik oldala nem olvasható ({title})",
+      "description": "Az integráció nem tudta értelmezni a mycas.casomes.ro egyik oldalát:\n\n`{reason}`\n\nValószínűleg megváltoztak a portál oldalai, ezért a számlák nem frissülnek (a legutóbb ismertek megmaradnak). Ennek nincs köze a bejelentkezéshez. Kérjük, [nyisson hibajegyet]({issues_url}), és csatolja a diagnosztikai adatokat (Beállítások → Eszközök és szolgáltatások → Compania de Apă Someș → ⋮ → Diagnosztikai adatok letöltése); ezek nem tartalmazzák a személyes adatait. Ez az üzenet magától eltűnik, amint az oldal ismét helyesen olvasható."
+    },
+    "notices_changed": {
+      "title": "A vízkimaradási közlemények nem olvashatók",
+      "description": "Az integráció nem tudta értelmezni a vízkimaradási közlemények oldalát (notificari.casomes.ro/blogs):\n\n`{reason}`\n\nValószínűleg megváltozott az oldal, ezért az integráció nem észleli az új vízkimaradásokat (a legutóbb ismertek megmaradnak). Kérjük, [nyisson hibajegyet]({issues_url}). Ez az üzenet magától eltűnik, amint az oldal ismét helyesen olvasható."
+    }
+  }
+}

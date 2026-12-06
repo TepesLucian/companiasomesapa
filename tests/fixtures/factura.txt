@@ -1,0 +1,86 @@
+Nr.ord.ORC: J1991000211121
+CUI: RO201217
+Web: www.casomes.ro
+Capital social: 6.878.520 lei
+Operator de date cu caracter personal nr.32103
+Sediul: Cluj-Napoca, Bd. 21 Decembrie 1989, nr. 79,
+       Judetul Cluj
+IBAN: RO67BTRL01301202990350XX
+Banca Transilvania
+Cod corespondenta 11220000000000000000000000000
+Abonatul: POPESCU ION  
+Adresa: STRADA EXEMPLU, Nr.1
+Cod postal: 400000
+Localitate: CLUJ-NAPOCA
+Judet: Cluj
+Adresa de corespondenta
+POPESCU ION  
+STRADA EXEMPLU, Nr.1
+Cod postal 400000
+CLUJ-NAPOCA,Cluj
+Numar: CPO0000001
+Data emiterii: 16.11.2026
+Data scadenta: 01.12.2026
+Partener afaceri: 1000000001
+Cont contract: 230000000001
+Contract: 100000/01.01.2025
+SUCURSALA CLUJ, B-DUL 21 DECEMBRIE
+1989, NR.79, CLUJ-NAPOCA
+Determinarea cantitativa a  serviciilor
+Apom.seria            Index1     Index2        MC       Perioada
+Denumirea
+serviciilor
+UM Cantitate Tarif
+-lei- 
+Valoare
+ -lei- 
+Valoare
+tva - lei - 
+Cota
+tva
+I26BA000001    31 41 10 13.10 - 10.11 Apa rece MC      10,00 7,080      70,80      7,79
+11%
+               Canal MC      10,00 7,510      75,10      8,26
+11%
+               01.10 - 31.10 Canal
+meteo
+MC       3,00 7,510      22,53      2,48
+11%
+Temei legal pret/tarif : Decizia ANRSC nr. 163/10.12.2025 aprobare 
+tarif,Hot.ADI 28/30.12.2025-Tarifele conexe,Legea nr. 227/2015,Legea
+207/2015-Penalitati 0,02%, Ordinul 88/2007 ANRSC
+C0010000000000000000000000000,96
+Total       168,43     18,53
+1. Total factura curenta :       186,96
+2. Incasat din sold creditor:          0,00
+3. Total de plata(1-2):       186,96
+Scadenta: 15 zile de la data emiterii facturii. Neachitarea facturii in termen de 30 de zile de la data scadentei atrage dupa sine
+penalitati de intarziere. In cazul societatilor aflate sub incidenta Legii 85/2014 scadenta este de 90 de zile de la data emiterii
+facturii. Neachitarea facturii in termen de 90/no_break_spacede zile de la data scadentei atrage dupa sine penalitati de intarziere.
+Instiintare : In caz de neplata a facturii in termen de 30 de zile de la data scadentei, poate fi intrerupta furnizarea serviciului
+conform Legii 241/2006, dar nu inainte de a 50-a zi de la emiterea facturii. Prestarea serviciului se face pe baza de contract.
+Compania de Apa Somes S. A. isi rezerva dreptul de a sista prestarea serviciului. Daca contractul Dvs. este anterior lunii
+Octombrie 2010 si/sau daca au intervenit modificari cu privire la utilizatorul serviciului (nume titular, adresa, cod fiscal, etc) va
+rugam sa va adresati Serviciului Contracte. Reluarea serviciului se face in termen de maxim 5 zile de la efectuarea platii si a
+cheltuielilor ocazionate de sistare/reluare a serviciului.
+Factura reprezinta titlu executoriu conform Legii 241/2006.
+Furtul de apa din sistemul public de alimentare cu apa constituie infractiune in domeniul serviciilor de utilitati publice
+si se pedepseste potrivit prevederilor Codului penal.
+Puteti vizualiza si plati factura online, simplu si rapid, accesand gratuit aplicatia MYCAS de pe pagina web www.casomes.ro
+Relatii clienti la CALL Center 0374-34.00.00 (valabil pentru clientii din Cluj-Napoca si zona rurala arondata)
+Luni - Joi intre orele 07:30-16:00 si Vineri Intre orele 07:30-13:30.
+Pentru efectuarea si identificarea platii, acordati atentie completarii corecte a partenerului de afaceri 1000000001 si
+numar factura CPO0000001
+Situatia soldului la data de 
+Sold precedent :
+Factura curenta :
+Sold total de plata :
+16.11.2026
+              0,00
+            186,96
+            186,96
+In cazul in care ati efectuat plata soldului precedent pana la primirea prezentei,
+va multumim si va rugam sa achitati in termen doar factura curenta. 
+C0010000000000000000000000000,96
+Consumul de apa: Citit
+Perioada factura: 13.10.2026 - 10.11.2026
