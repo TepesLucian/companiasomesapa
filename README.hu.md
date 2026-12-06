@@ -98,13 +98,25 @@ integráció soha nem küldi be.
 
 ## Telepítés
 
-### HACS
+### HACS (ajánlott)
+
+Kattintson a gombra, hogy megnyissa ezt a tárolót a HACS-ban a saját Home Assistantjában:
+
+[![Nyissa meg a Home Assistant-példányát és ezt a tárolót a Home Assistant Community Store-ban.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=TepesLucian&repository=companiasomesapa&category=integration)
+
+Ezután kattintson a **Letöltés** (*Download*) gombra, és **indítsa újra a Home
+Assistantot**.
+
+<details>
+<summary>Gomb nélkül</summary>
 
 1. A HACS-ban nyissa meg a ⋮ → **Egyéni tárolók** (*Custom repositories*) menüt, és adja
    hozzá a `https://github.com/TepesLucian/companiasomesapa` tárolót **Integráció**
    (*Integration*) típussal.
-2. Telepítse a **Compania de Apă Someș (myCAS)** integrációt, és indítsa újra a Home
+2. Töltse le a **Compania de Apă Someș (myCAS)** integrációt, és indítsa újra a Home
    Assistantot.
+
+</details>
 
 ### Kézi telepítés
 
@@ -121,8 +133,12 @@ Másolja a `custom_components/casomes` mappát a Home Assistant
 
 ## Beállítás
 
-**Beállítások → Eszközök és szolgáltatások → Integráció hozzáadása → Compania de Apă
-Someș**, majd válasszon:
+A telepítés és az újraindítás után kattintson ide:
+
+[![Nyissa meg a Home Assistant-példányát, és kezdje el egy új integráció beállítását.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=casomes)
+
+vagy lépjen a **Beállítások → Eszközök és szolgáltatások → Integráció hozzáadása →
+Compania de Apă Someș** menüpontra. Ezután válasszon:
 
 - **myCAS-fiók**: a myCAS e-mail-címe és jelszava. Az integráció egyszer bejelentkezik,
   hogy ellenőrizze őket, majd megjeleníti a számlákat, a mérőt és a vízkimaradásokat a

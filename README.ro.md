@@ -92,11 +92,22 @@ factură (plata este un formular pe acea pagină), iar integrarea nu îl trimite
 
 ## Instalare
 
-### HACS
+### HACS (recomandat)
+
+Apasă butonul pentru a deschide acest proiect în HACS pe Home Assistant-ul tău:
+
+[![Deschide instanța Home Assistant și acest depozit în Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=TepesLucian&repository=companiasomesapa&category=integration)
+
+Apoi apasă **Download** și **repornește Home Assistant**.
+
+<details>
+<summary>Fără buton</summary>
 
 1. În HACS: ⋮ → **Custom repositories**, adaugă
    `https://github.com/TepesLucian/companiasomesapa` ca **Integration**.
-2. Instalează **Compania de Apă Someș (myCAS)** și repornește Home Assistant.
+2. Descarcă **Compania de Apă Someș (myCAS)** și repornește Home Assistant.
+
+</details>
 
 ### Manual
 
@@ -113,7 +124,12 @@ Assistant și repornește Home Assistant.
 
 ## Configurare
 
-**Setări → Dispozitive și servicii → Adaugă integrare → Compania de Apă Someș**, apoi alege:
+După instalare și repornire, apasă:
+
+[![Deschide instanța Home Assistant și începe configurarea unei integrări noi.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=casomes)
+
+sau mergi la **Setări → Dispozitive și servicii → Adaugă integrare → Compania de Apă
+Someș**. Apoi alege:
 
 - **Cont myCAS**: emailul și parola myCAS. Integrarea se autentifică o dată ca să le
   verifice, apoi afișează facturile, contorul și întreruperile pentru fiecare loc de

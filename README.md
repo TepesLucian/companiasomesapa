@@ -91,11 +91,22 @@ bill has the same link. It's only a link for you: the portal has no payment link
 
 ## Installation
 
-### HACS
+### HACS (recommended)
+
+Click the button to open this repository in HACS on your Home Assistant:
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=TepesLucian&repository=companiasomesapa&category=integration)
+
+Then click **Download** and **restart Home Assistant**.
+
+<details>
+<summary>Without the button</summary>
 
 1. In HACS, open ⋮ → **Custom repositories**, add
    `https://github.com/TepesLucian/companiasomesapa` as an **Integration**.
-2. Install **Compania de Apă Someș (myCAS)** and restart Home Assistant.
+2. Download **Compania de Apă Someș (myCAS)** and restart Home Assistant.
+
+</details>
 
 ### Manual
 
@@ -112,7 +123,12 @@ folder and restart Home Assistant.
 
 ## Setup
 
-**Settings → Devices & services → Add integration → Compania de Apă Someș**, then pick:
+After installing and restarting, click:
+
+[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=casomes)
+
+or go to **Settings → Devices & services → Add integration → Compania de Apă Someș**. Then
+pick:
 
 - **myCAS account**: your myCAS email and password. The integration logs in once to check
   them, then shows the bills, meter and outages for every location on the account.
